@@ -43,10 +43,15 @@ The project focuses on identifying business trends and operational issues throug
 
 ## Power BI Dashboard
 
+
+
 ### 1. Business Overview
-- Revenue and monthly order trends
-- Delivery performance by state
-- Key business KPI cards
+
+![Business Overview](reports/business-overview.png)
+
+### 2. Delivery & Customer Experience Analysis
+
+![Delivery and Customer Insights](reports/delivery-customer-insights.png)
 
 ### 2. Delivery & Customer Experience Analysis
 - Customer review score distribution
